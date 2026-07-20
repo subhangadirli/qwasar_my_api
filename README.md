@@ -111,10 +111,11 @@ pytest -q                              # or: make test
 
 Documentation and links:
 
+- Live URL (Swagger UI): http://51.21.165.251:8000/docs
+- Live API base: http://51.21.165.251:8000/api/v1
 - Swagger UI: /docs
 - ReDoc: /redoc
-- Postman collection: postman_collection.json (import into Postman, set the base_url variable)
-- Live URL: TODO - paste your deployed URL here after hosting in the cloud
+- Postman collection: postman_collection.json (import into Postman, set the base_url variable to http://51.21.165.251:8000)
 
 ### The Core Team
 gadirli_s
